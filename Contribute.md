@@ -18,8 +18,18 @@ Also feel free to take a look at contribute pages of relevant projects.
 
 ## Common Interface for Voyager and Polestar applications.
 
+### Visualization & Analysis
+- Better Dropdown for mark type
+- Filter
+    - Quick Filter/Dynamic Query UI ([#2](https://github.com/uwdata/polestar/issues/2))
+    - Add more complex filter UI
+- Sorting ([#113](https://github.com/uwdata/polestar/issues/113))
+
+- Implement better univariate summary, possibly with histograms 
+([#144](https://github.com/uwdata/polestar/issues/144))
+
 ### Data Management
-- Improving Data Schema List
+- Improving Data Schema List ([#261](https://github.com/uwdata/polestar/issues/261))
   - Ordering (by name / by type / manual ordering)
   - Searching
   - Modify Variable Type [vlui#33](https://github.com/uwdata/vega-lite-ui/issues/33), add/edit description [vlui#60](https://github.com/uwdata/vega-lite-ui/issues/33), set default options for a particular variable.
@@ -34,18 +44,6 @@ Also feel free to take a look at contribute pages of relevant projects.
 - Back-end for Data Transformation
   - In-memory Data Management Layer
   - Data Management Server
-
-### Visualization & Analysis
-- Better Dropdown for mark type
-- Filter
-    - Quick Filter/Dynamic Query UI ([#2](https://github.com/uwdata/polestar/issues/2))
-    - Add more complex filter UI
-- Sorting ([#113](https://github.com/uwdata/polestar/issues/113))
-
-- Implement better univariate summary, possibly with histograms 
-([#144](https://github.com/uwdata/polestar/issues/144))
-
-- Extend schema viewer e.g., allow organizing fields into group, manual ordering ([#261](https://github.com/uwdata/polestar/issues/261))
 
 ### Provenance & History
 - Extend bookmark views ([#263](https://github.com/uwdata/polestar/issues/263))
