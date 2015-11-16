@@ -12,7 +12,6 @@ Also feel free to take a look at contribute pages of relevant projects.
 - [PoleStar: Contribute](https://github.com/uwdata/polestar/wiki/Contribute)
 - [Compass: Contribute](https://github.com/uwdata/compass/wiki/Contribute)
 
-
 ## Common Interface for Voyager and Polestar applications.
 
 - implement raw data viewer
