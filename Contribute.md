@@ -19,31 +19,33 @@ Also feel free to take a look at contribute pages of relevant projects.
 ## Common Interface for Voyager and Polestar applications.
 
 ### Data Management
-- implement raw data viewer
+- Implement raw data viewer
+
+- Integrate with Google Sheets
 
 - persistent storage for sharing uploaded data 
 
-### Features for analysis
+- Back-end for Data Transformation
+  - In-memory Data Management Layer
+  - Data Management Server
+
+### Analysis
 - Filter
     - Quick Filter/Dynamic Query UI ([#2](https://github.com/uwdata/polestar/issues/2))
     - Add more complex filter UI
 - Sorting ([#113](https://github.com/uwdata/polestar/issues/113))
 - More Complex UI for Data Transformation (depending on vegalite’s derive new values feature) 
 
-- implement better univariate summary, possibly with histograms 
+- Implement better univariate summary, possibly with histograms 
 ([#144](https://github.com/uwdata/polestar/issues/144))
 
-- extend schema viewer e.g., allow organizing fields into group, manual ordering ([#261](https://github.com/uwdata/polestar/issues/261))
+- Extend schema viewer e.g., allow organizing fields into group, manual ordering ([#261](https://github.com/uwdata/polestar/issues/261))
 
-- UI & Back-end for Data Transformation
-  - In-memory Data Management Layer
-  - Data Management Server
-
-### Features for Provenance & History
-- extend bookmark views ([#263](https://github.com/uwdata/polestar/issues/263))
-- allow annotating visualizations ([#199](https://github.com/uwdata/polestar/issues/199))
+### Provenance & History
+- Extend bookmark views ([#263](https://github.com/uwdata/polestar/issues/263))
+- Allow annotating visualizations ([#199](https://github.com/uwdata/polestar/issues/199))
 <!-- - add history view -->
 
-### Feature for sharing & integrating 
-- export to Vega-Editor 
-- export to lyra feature ([#7](https://github.com/uwdata/polestar/issues/7))
+### Export
+- Export to Vega-Editor 
+- Export to lyra feature ([#7](https://github.com/uwdata/polestar/issues/7))
