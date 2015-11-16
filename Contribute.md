@@ -19,7 +19,7 @@ Also feel free to take a look at contribute pages of relevant projects.
 ## Common Interface for Voyager and Polestar applications.
 
 ### Visualization & Analysis
-- Better Dropdown for mark type
+- Better dropdown for changing mark type
 - Filter
     - Quick Filter/Dynamic Query UI ([#2](https://github.com/uwdata/polestar/issues/2))
     - Add more complex filter UI
