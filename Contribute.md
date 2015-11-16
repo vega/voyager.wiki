@@ -11,3 +11,30 @@ Also feel free to take a look at contribute pages of relevant projects.
 - [Vegalite: Contribute](https://github.com/uwdata/vegalite/wiki/Contribute)
 - [PoleStar: Contribute](https://github.com/uwdata/polestar/wiki/Contribute)
 - [Compass: Contribute](https://github.com/uwdata/compass/wiki/Contribute)
+
+
+## Common Interface for PoleStar and Voyager and other Vega/Vegalite applications.
+
+- implement raw data viewer
+
+- implement better univariate summary, possibly with histograms 
+([#144](https://github.com/uwdata/polestar/issues/144))
+
+- persistent storage for sharing uploaded data 
+- extend schema viewer e.g., allow organizing fields into group, manual ordering ([#261](https://github.com/uwdata/polestar/issues/261))
+
+- UI & Back-end for Data Transformation
+  - Filter
+    - Quick Filter/Dynamic Query UI ([#2](https://github.com/uwdata/polestar/issues/2))
+    - Add more complex filter UI
+  - Sorting ([#113](https://github.com/uwdata/polestar/issues/113))
+  - More Complex UI for Data Transformation (depending on vegalite’s derive new values feature) 
+  - In-memory Data Management Layer
+  - Data Management Server
+
+- Provenance & History
+  - extend bookmark views ([#263](https://github.com/uwdata/polestar/issues/263))
+  - allow annotating visualizations ([#199](https://github.com/uwdata/polestar/issues/199))
+  - add history view 
+  
+- export to lyra feature ([#7](https://github.com/uwdata/polestar/issues/7))
