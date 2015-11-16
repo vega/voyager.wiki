@@ -13,7 +13,7 @@ Also feel free to take a look at contribute pages of relevant projects.
 - [Compass: Contribute](https://github.com/uwdata/compass/wiki/Contribute)
 
 
-## Common Interface for PoleStar and Voyager and other Vega/Vegalite applications.
+## Common Interface for Voyager and Polestar applications.
 
 - implement raw data viewer
 
