@@ -19,6 +19,12 @@ Also feel free to take a look at contribute pages of relevant projects.
 ## Common Interface for Voyager and Polestar applications.
 
 ### Data Management
+- Improving Data Schema List
+  - Ordering (by name / by type / manual ordering)
+  - Searching
+  - Modify Variable Type [vlui#33](https://github.com/uwdata/vega-lite-ui/issues/33), add/edit description [vlui#60](https://github.com/uwdata/vega-lite-ui/issues/33), set default options for a particular variable.
+  - UI for deriving new variables
+
 - Implement raw data viewer
 
 - Integrate with Google Sheets
@@ -29,12 +35,12 @@ Also feel free to take a look at contribute pages of relevant projects.
   - In-memory Data Management Layer
   - Data Management Server
 
-### Analysis
+### Visualization & Analysis
+- Better Dropdown for mark type
 - Filter
     - Quick Filter/Dynamic Query UI ([#2](https://github.com/uwdata/polestar/issues/2))
     - Add more complex filter UI
 - Sorting ([#113](https://github.com/uwdata/polestar/issues/113))
-- More Complex UI for Data Transformation (depending on vegalite’s derive new values feature) 
 
 - Implement better univariate summary, possibly with histograms 
 ([#144](https://github.com/uwdata/polestar/issues/144))
