@@ -28,6 +28,8 @@ Also feel free to take a look at contribute pages of relevant projects.
 - Implement better univariate summary, possibly with histograms 
 ([#144](https://github.com/uwdata/polestar/issues/144))
 
+- A way for creating ad-hoc queries
+
 ### Data Management
 - Improving Data Schema List ([#261](https://github.com/uwdata/polestar/issues/261))
   - Ordering (by name / by type / manual ordering)
