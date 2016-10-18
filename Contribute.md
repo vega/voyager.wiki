@@ -34,7 +34,7 @@ Also feel free to take a look at contribute pages of relevant projects.
 - Improving Data Schema List ([#261](https://github.com/uwdata/polestar/issues/261))
   - Ordering (by name / by type / manual ordering)
   - Searching
-  - Modify Variable Type [vlui#33](https://github.com/uwdata/vega-lite-ui/issues/33), add/edit description [vlui#60](https://github.com/uwdata/vega-lite-ui/issues/33), set default options for a particular variable.
+  - add/edit description [vlui#60](https://github.com/uwdata/vega-lite-ui/issues/33), set default options for a particular variable.
   - UI for deriving new variables
 
 - Implement raw data viewer
@@ -48,6 +48,7 @@ Also feel free to take a look at contribute pages of relevant projects.
   - Data Management Server
 
 ### Provenance & History
+
 - Extend bookmark views ([#263](https://github.com/uwdata/polestar/issues/263))
 - Allow annotating visualizations ([#199](https://github.com/uwdata/polestar/issues/199))
 <!-- - add history view -->
